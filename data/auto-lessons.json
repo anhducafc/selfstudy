@@ -1,6 +1,31 @@
 {
-  "updated": "2026-11-27T04:15:40.000Z",
+  "updated": "2026-12-01T10:56:28.456Z",
   "lessons": [
+    {
+      "id": "yt-KLf25wR7bNQ",
+      "level": "A2",
+      "skill": "listening",
+      "title": "🫖🧋🥛What does Becca do with her teabags? | Improve your listening with Real Easy English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "KLf25wR7bNQ"
+      },
+      "minutes": 7,
+      "published": "2026-11-30T10:00:19+00:00",
+      "series": "Real Easy English",
+      "feed": "@bbclearningenglish",
+      "desc": "YOUR TURN: How do you like to take your tea? With milk and sugar, or perhaps you do something unusual! Tell us in the comments👇👇👇\nYou can find ALL the Real Easy English episodes here 👉 https://bbc.in/4cHGL7L\n00:00 Tea or coffee? Quick questions about tea\n00:31 Why tea is the topic of today's episode\n00:01:03 A cuppa tea, kettles and tea habits\n00:03:17 Biscuits, dunking and herbal tea\n00:04:37 Bad cups of tea and tea vocabulary recap\n🤩🤩🤩 SUBSCRIBE to our YouTube channel for more English videos and podcast English to help you improve your English language 👉 http://tinyurl.com/ps3hplv\nWe",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-Q0Cgk4kKDfQ",
       "level": "B1",
