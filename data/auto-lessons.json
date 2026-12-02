@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-01T10:56:28.456Z",
+  "updated": "2026-12-02T17:27:59.236Z",
   "lessons": [
+    {
+      "id": "yt-Y8AsgoNhAv8",
+      "level": "B2",
+      "skill": "vocab",
+      "title": "Election victory for Spain's Conservatives | Learning English from the News",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "Y8AsgoNhAv8"
+      },
+      "minutes": 10,
+      "published": "2026-12-02T12:49:19+00:00",
+      "series": "English from the News",
+      "feed": "@bbclearningenglish",
+      "desc": "Georgie and Becca explain this news story and teach you vocabulary from the headlines. 🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4tx33SP  and for more episodes of Learning English from the News: https://bbc.in/4svEN2L\nSpain’s right-wing parties are expected to form a joint government, called a coalition, after winning more votes than the ruling Socialist party. Prime Minister Pedro Sanchez has announced his resignation as party leader following the election loss.\n(Photo by Burak Akbulut/Anadolu via Getty Images)\n00:00 Introduction: Spain's election result\n",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
+    {
+      "id": "yt-o5S5YWSfoK4",
+      "level": "B2",
+      "skill": "listening",
+      "title": "What is borderline personality disorder? - Anees Bahji",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "TED-Ed",
+        "videoId": "o5S5YWSfoK4"
+      },
+      "minutes": 6,
+      "published": "2026-12-01T16:00:54+00:00",
+      "series": "TED-Ed",
+      "feed": "@TEDEd",
+      "desc": "Explore how personality disorders develop, and dig into the diagnosis and treatment of these common mental health conditions.\n--\nToday, as many as 1 in 10 people live with a personality disorder: conditions where parts of a person’s personality cause major problems in their relationships and everyday life. These diagnoses still carry a lot of stigma, within society and even within the mental health system. So, how do personality disorders develop? Anees Bahji digs into the diagnosis and treatment of these common conditions.\nLesson by Anees Bahji, directed by Rowena Sheehan.\n-------------------",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-KLf25wR7bNQ",
       "level": "A2",
