@@ -1,6 +1,81 @@
 {
-  "updated": "2026-12-02T17:27:59.236Z",
+  "updated": "2026-12-03T21:33:37.381Z",
   "lessons": [
+    {
+      "id": "yt-y5uNG-0_HpA",
+      "level": "B2",
+      "skill": "listening",
+      "title": "The mystery behind one of the world’s deadliest diseases - Cella Wright",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "TED-Ed",
+        "videoId": "y5uNG-0_HpA"
+      },
+      "minutes": 6,
+      "published": "2026-12-03T16:01:10+00:00",
+      "series": "TED-Ed",
+      "feed": "@TEDEd",
+      "desc": "Explore the science of prion diseases, and how tools like AlphaFold can help us understand their cause and develop treatments.\n--\nFor centuries, scientists sought the cause of a family of neurodegenerative diseases that were causing hole-riddled brain tissue and were 100% fatal. The course of these diseases was unusually drawn-out, the pathogen seemed especially small, and it somehow replicated without conventional genetic material. So, how was it being transmitted? Cella Wright explores the science of prion diseases.\nLesson by Cella Wright, directed by Vicente Numpaque, Dr3i Studio.\nThis vide",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
+    {
+      "id": "yt-f2FlKi3GNvQ",
+      "level": "B1",
+      "skill": "listening",
+      "title": "Ghosting hurts so much! 6 Minute English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "f2FlKi3GNvQ"
+      },
+      "minutes": 7,
+      "published": "2026-12-03T10:58:08+00:00",
+      "series": "6 Minute English",
+      "feed": "@bbclearningenglish",
+      "desc": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4j5sjfe\n😍 Imagine the situation… you go on a first date with someone and everything seems like it went quite well.\n📱You say you'll see each other again and you send a message trying to arrange a second date. But there's no response. You message again… still no response!\n👻 Sadly, many of us have had this experience. It's called ghosting and it doesn't only happen in the dating world.\n👩‍🏫 Becca and Phil discuss this and teach you some new vocabulary.\n00:00 Have you ever ignored someone’s message?\n00:53 The qu",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
+    {
+      "id": "yt-d3JU2uX2OII",
+      "level": "B1",
+      "skill": "vocab",
+      "title": "Language Clinic: Live answers to all your questions",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "British Council",
+        "videoId": "d3JU2uX2OII"
+      },
+      "minutes": 5,
+      "published": "2026-12-03T03:05:52+00:00",
+      "series": "British Council",
+      "feed": "@BritishCouncilEnglish",
+      "desc": "Join me LIVE every Wednesday to get instant answers to all your questions about grammar, vocabulary, pronunciation, skills, exam preparation, cats, guitars, cooking ... anything you like!\nNeil",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-Y8AsgoNhAv8",
       "level": "B2",
@@ -17,6 +92,31 @@
       "series": "English from the News",
       "feed": "@bbclearningenglish",
       "desc": "Georgie and Becca explain this news story and teach you vocabulary from the headlines. 🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4tx33SP  and for more episodes of Learning English from the News: https://bbc.in/4svEN2L\nSpain’s right-wing parties are expected to form a joint government, called a coalition, after winning more votes than the ruling Socialist party. Prime Minister Pedro Sanchez has announced his resignation as party leader following the election loss.\n(Photo by Burak Akbulut/Anadolu via Getty Images)\n00:00 Introduction: Spain's election result\n",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
+    {
+      "id": "yt-nXEph-19AJo",
+      "level": "B1",
+      "skill": "vocab",
+      "title": "Live lesson: Language to talk about film and TV series",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "British Council",
+        "videoId": "nXEph-19AJo"
+      },
+      "minutes": 5,
+      "published": "2026-12-02T03:31:33+00:00",
+      "series": "British Council",
+      "feed": "@BritishCouncilEnglish",
+      "desc": "Join Jo and Neil for another great live lesson! This week they're looking at useful language to talk with friends about films and TV series, or to write reviews of your favourite movies or shows.",
       "tasks": [
         "Xem video, dừng lại ở mỗi từ/cụm từ mới",
         "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
