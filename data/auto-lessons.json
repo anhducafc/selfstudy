@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-03T21:33:37.381Z",
+  "updated": "2026-12-08T07:43:46.597Z",
   "lessons": [
+    {
+      "id": "yt-fUGRyWAyAPA",
+      "level": "A2",
+      "skill": "listening",
+      "title": "💻📦🤩 Do you shop online often? | Improve your listening with Real Easy English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "fUGRyWAyAPA"
+      },
+      "minutes": 7,
+      "published": "2026-12-07T10:00:27+00:00",
+      "series": "Real Easy English",
+      "feed": "@bbclearningenglish",
+      "desc": "YOUR TURN: Do you shop online often? What was the last thing your ordered Tell us about it in the comments! 👇👇👇\nYou can find ALL the Real Easy English episodes here 👉 https://bbc.in/4cHGL7L\n00:00 Why is Georgie excited?\n01:20 Returning packages\n01:45 Pros of buying tech online\n02:53 Buying food online\n03:50 What DON’T we like to buy online?\n04:23 Have we had any problems buying things online?\n🤩🤩🤩 SUBSCRIBE to our YouTube channel for more English videos and podcast English to help you improve your English language 👉 http://tinyurl.com/ps3hplv\nWe like receiving and reading your comments ",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-y5uNG-0_HpA",
       "level": "B2",
