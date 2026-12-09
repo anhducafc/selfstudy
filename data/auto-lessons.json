@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-08T07:43:46.597Z",
+  "updated": "2026-12-09T06:46:04.963Z",
   "lessons": [
+    {
+      "id": "yt-GHa3dOfUdGo",
+      "level": "B1",
+      "skill": "vocab",
+      "title": "Live lesson: Talking about hopes, plans, dreams and wishes",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "British Council",
+        "videoId": "GHa3dOfUdGo"
+      },
+      "minutes": 5,
+      "published": "2026-12-09T02:02:28+00:00",
+      "series": "British Council",
+      "feed": "@BritishCouncilEnglish",
+      "desc": "Join Jo for another great live lesson!  This week, we're looking at what's on your 'bucket list'... Not sure what a bucket list is? Come along and find out!",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
+    {
+      "id": "yt-hrISPUpa3sc",
+      "level": "B2",
+      "skill": "listening",
+      "title": "How to walk correctly - Allegra Pearl",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "TED-Ed",
+        "videoId": "hrISPUpa3sc"
+      },
+      "minutes": 6,
+      "published": "2026-12-08T16:00:56+00:00",
+      "series": "TED-Ed",
+      "feed": "@TEDEd",
+      "desc": "Learn more at https://brilliant.org/TedEd\n--\nAs simple as it seems, walking is a complex process that requires seamless coordination between the brain, muscles, bones, and joints. While we can’t control every factor that affects our gait, most of us aim to move in a way that feels good and avoids injury. So, is there a “right” way to walk? Allegra Pearl digs into the behavioral, medical, and anatomical factors that can affect how you walk.\nLesson by Allegra Pearl, directed by Noam Sussman, Homework Studio.\n----------------------------------------------\n-----------------------------------------",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-fUGRyWAyAPA",
       "level": "A2",
