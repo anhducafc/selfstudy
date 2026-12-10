@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-09T06:46:04.963Z",
+  "updated": "2026-12-10T10:25:04.614Z",
   "lessons": [
+    {
+      "id": "yt-GFKmhLY66Kc",
+      "level": "B2",
+      "skill": "vocab",
+      "title": "Social media ban for under 16s in the UK | Learning English from the News",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "GFKmhLY66Kc"
+      },
+      "minutes": 10,
+      "published": "2026-12-09T12:20:37+00:00",
+      "series": "English from the News",
+      "feed": "@bbclearningenglish",
+      "desc": "Phil and Becca explain this news story and teach you vocabulary from the headlines. 🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4AfNznQ and for more episodes of Learning English from the News: https://bbc.in/4svEN2L\nThe UK Government has announced that under 16s will be banned from a wide range of social media platforms from May next year. The regulations will apply to most social media sites. There are exemptions for messaging, gaming and news sites. This announcement comes a year after Australia announced a similar ban.\n(Photo via Getty Images)\n00:00 Intro",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-GHa3dOfUdGo",
       "level": "B1",
