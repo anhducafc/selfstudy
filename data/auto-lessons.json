@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-10T10:25:04.614Z",
+  "updated": "2026-12-11T11:34:48.837Z",
   "lessons": [
+    {
+      "id": "yt-AeaSvauKFAQ",
+      "level": "B1",
+      "skill": "listening",
+      "title": "Climate change might affect your coffee! 6 Minute English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "AeaSvauKFAQ"
+      },
+      "minutes": 7,
+      "published": "2026-12-10T11:04:50+00:00",
+      "series": "6 Minute English",
+      "feed": "@bbclearningenglish",
+      "desc": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4l2r2qR\n☕🤎 How many coffees have you had today? We do of course love a cup of tea in the UK, but many of us also like to drink coffee... in fact, some of us actually prefer it!\n🌏🌡️But do you know where the coffee you drink is grown? Climate change is having an effect on all coffee growers, including those in Vietnam, and it may end up changing the type of coffee beans we make our coffee from.\n🧑‍🏫Neil and Georgie discuss this and teach you some new vocabulary.\n00:00 Could you live without coffee?\n00:47 The q",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-GFKmhLY66Kc",
       "level": "B2",
