@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-11T11:34:48.837Z",
+  "updated": "2026-12-15T16:01:45.501Z",
   "lessons": [
+    {
+      "id": "yt-v8EZmbQTy8k",
+      "level": "A2",
+      "skill": "listening",
+      "title": "🗑🗂🗃 How organised are you? | Improve your listening with Real Easy English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "v8EZmbQTy8k"
+      },
+      "minutes": 7,
+      "published": "2026-12-14T10:00:02+00:00",
+      "series": "Real Easy English",
+      "feed": "@bbclearningenglish",
+      "desc": "YOUR TURN: How organised are you? What do you find difficult to organise. Tell us about it in the comments! 👇👇👇\nYou can find ALL the Real Easy English episodes here 👉 https://bbc.in/4cHGL7L\n🤩🤩🤩 SUBSCRIBE to our YouTube channel for more English videos and podcast English to help you improve your English language 👉 http://tinyurl.com/ps3hplv\nWe like receiving and reading your comments - please use English when you comment 😊",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-AeaSvauKFAQ",
       "level": "B1",
