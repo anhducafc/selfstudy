@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-15T16:01:45.501Z",
+  "updated": "2026-12-16T09:51:02.443Z",
   "lessons": [
+    {
+      "id": "yt-j2IWjZe09q8",
+      "level": "B2",
+      "skill": "listening",
+      "title": "Is this the worst sound in the world? - Shannon Odell",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "TED-Ed",
+        "videoId": "j2IWjZe09q8"
+      },
+      "minutes": 6,
+      "published": "2026-12-15T16:00:06+00:00",
+      "series": "TED-Ed",
+      "feed": "@TEDEd",
+      "desc": "Explore what causes the deafening shriek of microphone feedback, and how engineers address these positive feedback loops.\n--\nIn 2007, over a million people were recruited for an experiment: voting on the most unbearable sounds. Coming in second was a sound capable of making an entire room recoil: the deafening shriek of microphone feedback. Audio engineers aim to avoid feedback at all costs, yet predicting when it will happen isn’t always simple. So, why do certain sounds trigger feedback? Shannon Odell investigates.\nLesson by Shannon Odell, directed by Anton Bogaty.\nMath is brimming with powe",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-v8EZmbQTy8k",
       "level": "A2",
