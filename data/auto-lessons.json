@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-16T09:51:02.443Z",
+  "updated": "2026-12-17T02:26:48.372Z",
   "lessons": [
+    {
+      "id": "yt-PVMCRMIgGcM",
+      "level": "B2",
+      "skill": "vocab",
+      "title": "A healthy diet can include ultra-processed foods, study suggests | Learning English from the News",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "PVMCRMIgGcM"
+      },
+      "minutes": 10,
+      "published": "2026-12-16T13:46:59+00:00",
+      "series": "English from the News",
+      "feed": "@bbclearningenglish",
+      "desc": "🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/49s5BZ6 and for more episodes of Learning English from the News: https://bbc.in/4svEN2L\nResearchers from Harvard university have found that a healthy diet can include some ultra-processed foods, which are foods with lots of ingredients and that go through many changes in a factory. Learn more about this with Pippa and Georgie.\n(Photo via Getty Images)\n00:00 Introduction: Ultra-processed foods and health\n00:42 What does the new research about ultra-processed foods say?\n02:18 Headline 1: Learn what 'Overcooked' means",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-j2IWjZe09q8",
       "level": "B2",
