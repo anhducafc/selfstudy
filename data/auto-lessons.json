@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-17T02:26:48.372Z",
+  "updated": "2026-12-18T01:29:29.120Z",
   "lessons": [
+    {
+      "id": "yt-Jt-18xu2hGg",
+      "level": "B2",
+      "skill": "listening",
+      "title": "Why is it so hard to solve world hunger? - Stephanie H. Smith",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "TED-Ed",
+        "videoId": "Jt-18xu2hGg"
+      },
+      "minutes": 6,
+      "published": "2026-12-17T16:00:08+00:00",
+      "series": "TED-Ed",
+      "feed": "@TEDEd",
+      "desc": "Dig into the economic factors that cause hunger and global poverty, and the policies that can effectively address these struggles.\n--\nAt the height of WWII, Bengal, then under British colonial rule, experienced a tragic paradox. Rice production was increasing, suggesting that there was more than enough food to go around. Yet in one year, more than 3 million people died due to starvation, malnourishment, and disease. So, how could this horrific tragedy have happened? Stephanie H. Smith digs into the economics of global hunger.\nLesson by Stephanie H. Smith, directed by Totem Creative.\nThis video",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
+    {
+      "id": "yt-Xeo5bOP7PFc",
+      "level": "B1",
+      "skill": "listening",
+      "title": "How to love winter (even if you hate it!) 6 Minute English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "Xeo5bOP7PFc"
+      },
+      "minutes": 7,
+      "published": "2026-12-17T10:51:16+00:00",
+      "series": "6 Minute English",
+      "feed": "@bbclearningenglish",
+      "desc": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4tNbj0Z\n⛅ What is your favourite season? Do you prefer it when it's hot, cold, dry or wet? Or perhaps you don't have a winter season where you live!\n❄️ Many people in the UK find the winter months hard, as they don't get as much sunlight as they do in the summer, but there are things we can do to cheer ourselves up.\n🧑‍🏫Neil and Beth discuss this and teach you some new vocabulary.\n00:00 Do you prefer summer or winter?\n00:54 The quiz: True or false? Vitamin D is good for our bones, teeth and muscles.\n01:15 Why d",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-PVMCRMIgGcM",
       "level": "B2",
