@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:29:29.120Z",
+  "updated": "2026-12-19T01:18:48.247Z",
   "lessons": [
     {
       "id": "yt-Jt-18xu2hGg",
@@ -46,6 +46,31 @@
         "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
         "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
         "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
+    {
+      "id": "yt-ugwUV9_90Ss",
+      "level": "B1",
+      "skill": "vocab",
+      "title": "Christmas traditions - a British Council English podcast",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "British Council",
+        "videoId": "ugwUV9_90Ss"
+      },
+      "minutes": 5,
+      "published": "2026-12-17T09:06:45+00:00",
+      "series": "British Council",
+      "feed": "@BritishCouncilEnglish",
+      "desc": "",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
       ],
       "vocab": [],
       "questions": [],
