@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-19T01:18:48.247Z",
+  "updated": "2026-12-22T03:20:23.405Z",
   "lessons": [
+    {
+      "id": "yt-elOvSr5FyxE",
+      "level": "A2",
+      "skill": "listening",
+      "title": "🎄What makes Christmas magical? ✨ | Improve your listening with Real Easy English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "elOvSr5FyxE"
+      },
+      "minutes": 7,
+      "published": "2026-12-21T10:00:27+00:00",
+      "series": "Real Easy English",
+      "feed": "@bbclearningenglish",
+      "desc": "YOUR TURN: ✨ Do you celebrate Christmas, another festival, or something else at this time of year? We'd love to hear how you spend this season!\nYou can find ALL the Real Easy English episodes here 👉 https://bbc.in/4cHGL7L\n00:00 The magic of Christmas\n00:45 Getting into the Christmas spirit\n02:00 Christmas as a child and an adult\n03:17 Christmas memories\n05:02 Enjoying Christmas as an adult\n06:51 Christmas vocabulary recap\nWe like receiving and reading your comments - please use English when you comment. 😊\n(Images: Getty)",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-Jt-18xu2hGg",
       "level": "B2",
