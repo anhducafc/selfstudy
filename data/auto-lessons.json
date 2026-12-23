@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-22T03:20:23.405Z",
+  "updated": "2026-12-23T02:21:56.199Z",
   "lessons": [
+    {
+      "id": "yt-ngjMB3Cq8tk",
+      "level": "B2",
+      "skill": "listening",
+      "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "TED-Ed",
+        "videoId": "ngjMB3Cq8tk"
+      },
+      "minutes": 6,
+      "published": "2026-12-22T16:01:20+00:00",
+      "series": "TED-Ed",
+      "feed": "@TEDEd",
+      "desc": "Explore the phenomenon known as sleep inertia, which is why you sometimes feel groggy or slow to function after you wake up.\n--\nA tendril of sound reaches out and pulls you from profound depths of peaceful oblivion. The noise is coming from your alarm clock. You’re the one who set it; and you’ve done it thousands of times— but waking up today feels especially hard. So, what causes that groggy feeling when you’re transitioning from asleep to awake? Andrew McHill digs into the phenomenon known as sleep inertia.\nLesson by Andrew McHill, directed by Magali García.\n---------------------------------",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-elOvSr5FyxE",
       "level": "A2",
