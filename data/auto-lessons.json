@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-23T02:21:56.199Z",
+  "updated": "2026-12-24T02:40:32.431Z",
   "lessons": [
+    {
+      "id": "yt-Jfqec11dgRE",
+      "level": "B2",
+      "skill": "vocab",
+      "title": "Top stories of 2026 | Learning English from the News",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "Jfqec11dgRE"
+      },
+      "minutes": 10,
+      "published": "2026-12-23T12:00:01Z",
+      "series": "English from the News",
+      "feed": "@bbclearningenglish",
+      "desc": "🔎 For a free worksheet, and all the vocabulary and definitions: https://bbc.in/4BC3ePj and for more episodes of Learning English from the News: https://bbc.in/4svEN2L\nIn this special episode, Neil and Pippa look back at some of the big headlines from the year. In February 2026, we reported on the start of the US-Israel war with Iran. In September 2026, we looked at stories about the dangers of AI. And in October 2026, we looked at protests by young people across Europe and around the world.\n00:00 Introduction: We’re looking back at some of the biggest news stories of 2026\n00:40 The US-Israel ",
+      "tasks": [
+        "Xem video, dừng lại ở mỗi từ/cụm từ mới",
+        "Ghi 3 cụm từ và tự đặt câu vào ô Ghi chú",
+        "Ôn lại bằng flashcard (nếu bài có từ vựng)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-ngjMB3Cq8tk",
       "level": "B2",
