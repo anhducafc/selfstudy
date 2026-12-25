@@ -1,6 +1,31 @@
 {
-  "updated": "2026-12-24T02:40:32.431Z",
+  "updated": "2026-12-25T02:35:42.500Z",
   "lessons": [
+    {
+      "id": "yt-q_97OvHN0jQ",
+      "level": "B1",
+      "skill": "listening",
+      "title": "The psychology of gift giving 6 Minute English",
+      "titleVi": "",
+      "source": {
+        "type": "youtube",
+        "provider": "BBC Learning English",
+        "videoId": "q_97OvHN0jQ"
+      },
+      "minutes": 7,
+      "published": "2026-12-24T11:00:00+00:00",
+      "series": "6 Minute English",
+      "feed": "@bbclearningenglish",
+      "desc": "Find a free worksheet, transcript and quiz for this episode here 👉 https://bbc.in/4ksUPbi\n🎁 What was the last gift you gave someone? Did the person you gave it to like it? They probably did, but you might be interested to know some surprising findings about the psychology of gift-giving. Sometimes, presents that we think will be appreciated more are actually the ones that the recipient of the gift prefers the least! Phil and Becca discuss this and teach you some new vocabulary.\n00:00 What makes a good gift?\n00:48 Quiz question: True or false? People prefer to receive an object rather than an",
+      "tasks": [
+        "Xem lần 1 không phụ đề, tóm tắt ý chính bằng 1 câu",
+        "Xem lần 2 bật phụ đề CC, ghi 3 cụm từ mới",
+        "Làm quiz (nếu có)"
+      ],
+      "vocab": [],
+      "questions": [],
+      "status": "new"
+    },
     {
       "id": "yt-Jfqec11dgRE",
       "level": "B2",
